@@ -1,0 +1,124 @@
+{
+  "hero_subtitle": "The AI agent platform that executes processes for you",
+  "hero_description_part1": "Design, train and deploy ",
+  "no_code": "no-code",
+  "hero_description_part2": " agents that don't just answer: they ",
+  "executes_processes": "execute real processes inside your business.",
+  "try_demo": "Try demo",
+  "terms_and_conditions": "Terms and conditions",
+
+  "whyUnique": "Why we're different",
+  "easyToUse": "Easy to use",
+  "easyToUseDescription": "No technical skills required: build and adjust your agents from a <1>100% no-code</1> interface, designed for business teams.",
+  "quickImplementation": "Quick implementation",
+  "quickImplementationDescription": "We get your first agent into production in days, not months, with <1>expert guidance</1> throughout the process.",
+  "totalCustomization": "Total customization",
+  "totalCustomizationDescription": "Every agent adapts to your processes, your brand voice and your systems, with <1>tailor-made integrations</1> for every area of your company.",
+  "scalability": "Scalability",
+  "scalabilityDescription": "Start with one agent and scale to a full network of connected agents, <1>without rebuilding anything from scratch</1>.",
+  "latamFocus": "LATAM focus",
+  "latamFocusDescription": "Built by and for Latin American companies, with <1>local, Spanish-speaking support</1> at every step.",
+
+  "brainwave_services": [
+    "24/7 customer support automation",
+    "Automatic lead qualification and follow-up",
+    "Integration with your CRM, ERP and current tools",
+    "Personalized content and response generation",
+    "Real-time performance metrics and reporting"
+  ],
+
+  "firstSection": {
+    "title": "AI that understands your business and acts accordingly",
+    "seeMore": "See more"
+  },
+
+  "secondSection": {
+    "title": "An AI solution for every stage of your company",
+    "smallBusiness": "Small businesses",
+    "smallBusiness_desc": "Add your first AI agent with no friction. Automate <1>one key process</1> — sales, support or scheduling — and free up your team's time from day one.",
+    "drive": "Discover Drive",
+    "mediumBusiness": "Mid-size companies",
+    "mediumBusiness_desc": "Manage several agents in parallel from a no-code platform. Connect <1>your channels and systems</1> to scale operations without adding headcount.",
+    "foundation": "Discover Foundation",
+    "enterprise": "Large enterprises",
+    "enterprise_desc": "An AI layer that integrates with your CRM, ERP, BI and core systems, designed by Bizit Global to <1>execute end-to-end processes</1> with enterprise-grade governance and SLAs.",
+    "evolution": "Discover Evolution"
+  },
+
+  "third_section": {
+    "bizit_points": [
+      "Over 15 years supporting digital transformation for companies across LATAM",
+      "Multidisciplinary team of AI, data and integration specialists",
+      "Custom implementations, from strategy through to operation"
+    ],
+    "drive": "DRIVE",
+    "foundation": "FOUNDATION",
+    "evolution": "EVOLUTION",
+    "title": "An AI ecosystem for every level of maturity",
+    "description": "From your first agent to an AI infrastructure that runs across your whole organization: choose the level that fits where you are today.",
+    "trust": "Companies that already trust us",
+    "bizit_title": "Bizit Global",
+    "bizit_description": "BGenAI is developed by Bizit Global, a technology partner specialized in digital transformation and applied artificial intelligence for business processes.",
+    "support_title": "Dedicated support",
+    "support_description": "A team of specialists supports you through implementation, fine-tuning and ongoing support for your AI agents.",
+    "support_detail": "Available in Spanish and English, with response times built around your operation.",
+    "certifications": "Certifications",
+    "certifications_description": "We work to the highest quality and information security standards on every project.",
+    "trusted_by": "Brands that trust BGenAI"
+  },
+
+  "fourth_section": {
+    "title": "Tutorial videos",
+    "subtitle": "Learn to get the most out of your AI agents",
+    "footer": "© Bizit Global. All rights reserved."
+  },
+
+  "footer": {
+    "linksTitle": "Links",
+    "home": "Home",
+    "about": "About",
+    "users": "Customers",
+    "services": "Services",
+    "contact": "Contact",
+    "bizit": "Bizit Global",
+    "terms": "Terms and conditions",
+    "newsletter": "Subscribe for updates"
+  },
+
+  "features": {
+    "1": { "title": "Smart automation", "description": "Agents that handle repetitive tasks so your team can focus on what matters." },
+    "2": { "title": "24/7 conversational support", "description": "Answer customer queries anytime, on Web and WhatsApp." },
+    "3": { "title": "Automatic scheduling", "description": "Coordinate meetings and appointments without back-and-forth messages." },
+    "4": { "title": "Email management", "description": "Classify, reply to and follow up on your emails automatically." },
+    "5": { "title": "Native integrations", "description": "Connect your agents with the CRM, ERP and tools you already use." },
+    "6": { "title": "AI-assisted sales", "description": "Guide your customers through the entire purchase process." },
+    "7": { "title": "Security and access control", "description": "Define permissions and traceability for every agent and process." },
+    "8": { "title": "Smart search", "description": "Find information in seconds within your own documents." },
+    "9": { "title": "Real-time metrics", "description": "Measure the impact of your agents with clear, actionable reports." },
+    "10": { "title": "Consistent brand identity", "description": "Your agents speak with your brand's tone and personality." }
+  },
+
+  "services": {
+    "drive": {
+      "title": "Drive",
+      "description": "Your first AI agent, ready to operate in weeks.",
+      "features": [
+        { "title": "Includes", "items": ["1 preconfigured agent", "Web and WhatsApp integration", "Implementation support"] }
+      ]
+    },
+    "foundation": {
+      "title": "Foundation",
+      "description": "A no-code platform to manage several agents at once.",
+      "features": [
+        { "title": "Includes", "items": ["Up to 3 agents in parallel", "Multichannel", "CRM/ERP integration"] }
+      ]
+    },
+    "evolution": {
+      "title": "Evolution",
+      "description": "The AI infrastructure that transforms every area of your organization.",
+      "features": [
+        { "title": "Includes", "items": ["Unlimited agents", "Enterprise governance and SLAs", "Custom implementation"] }
+      ]
+    }
+  }
+}

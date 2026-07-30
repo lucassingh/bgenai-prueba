@@ -1,0 +1,61 @@
+<svg width="2134" height="2154" viewBox="0 0 2134 2154" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes draw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    
+    .circuit-line {
+      stroke: #B2F326;
+      stroke-width: 3;
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+      animation: draw 3s linear forwards infinite;
+    }
+    
+    /* Diferentes tiempos de inicio para crear efecto secuencial */
+    .line1 { animation-delay: 0s; }
+    .line2 { animation-delay: 0.2s; }
+    .line3 { animation-delay: 0.4s; }
+    .line4 { animation-delay: 0.6s; }
+    .line5 { animation-delay: 0.8s; }
+    .line6 { animation-delay: 1s; }
+    .line7 { animation-delay: 1.2s; }
+    .line8 { animation-delay: 1.4s; }
+    .line9 { animation-delay: 1.6s; }
+    .line10 { animation-delay: 1.8s; }
+    .line11 { animation-delay: 2s; }
+    .line12 { animation-delay: 2.2s; }
+    .line13 { animation-delay: 2.4s; }
+    .line14 { animation-delay: 2.6s; }
+    .line15 { animation-delay: 2.8s; }
+    .line16 { animation-delay: 3s; }
+    .line17 { animation-delay: 3.2s; }
+    .line18 { animation-delay: 3.4s; }
+    .line19 { animation-delay: 3.6s; }
+  </style>
+  
+  <!-- Círculo central -->
+  <circle cx="1067.46" cy="1051.07" r="61" fill="#B2F326"/>
+  
+  <!-- Líneas del circuito con animación -->
+  <line class="circuit-line line1" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(0.627088 0.778948 0.778948 -0.627088 1092 1078)"/>
+  <line class="circuit-line line2" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(-0.644976 0.764203 0.764203 0.644976 1061.26 1051)"/>
+  <line class="circuit-line line3" x1="1083.45" y1="1024.21" x2="1634.38" y2="139.415"/>
+  <line class="circuit-line line4" x1="1058.96" y1="1027.46" x2="386.707" y2="230.935"/>
+  <line class="circuit-line line5" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(0.275357 0.961342 0.961342 -0.275357 1067 1052)"/>
+  <line class="circuit-line line6" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(-0.96384 0.266482 0.266482 0.96384 1055.61 1052)"/>
+  <line class="circuit-line line7" x1="1066.01" y1="1063.61" x2="2049.75" y2="719.169"/>
+  <line class="circuit-line line8" x1="1057.77" y1="1051.85" x2="822.183" y2="36.5274"/>
+  <line class="circuit-line line9" x1="1087.2" y1="1060.25" x2="2041.95" y2="1478.4"/>
+  <line class="circuit-line line10" x1="1088.53" y1="1049.03" x2="1885.06" y2="376.773"/>
+  <line class="circuit-line line11" x1="1069.48" y1="1048.72" x2="206.318" y2="464.485"/>
+  <line class="circuit-line line12" x1="1057.28" y1="1043.5" x2="189.662" y2="1621.1"/>
+  <line class="circuit-line line13" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(-0.0259863 0.999662 0.999662 0.0259863 1056.09 1112)"/>
+  <line class="circuit-line line14" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(-0.328624 0.944461 0.944461 0.328624 1055.52 1063)"/>
+  <line class="circuit-line line15" y1="-1.5" x2="1042.3" y2="-1.5" transform="matrix(-0.93684 -0.349757 -0.349757 0.93684 1044.46 1051.55)"/>
+  <line class="circuit-line line16" x1="1066.22" y1="1043.28" x2="1069.14" y2="0.991653"/>
+  <line class="circuit-line line17" x1="1091.67" y1="1059.81" x2="2133.96" y2="1062.74"/>
+  <line class="circuit-line line18" x1="1043.28" y1="1050.92" x2="0.991653" y2="1048"/>
+</svg>

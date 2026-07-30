@@ -1,0 +1,124 @@
+{
+  "hero_subtitle": "La plataforma de agentes de IA que ejecuta procesos por vos",
+  "hero_description_part1": "Diseñá, entrená y desplegá agentes con ",
+  "no_code": "no-code",
+  "hero_description_part2": " que no solo responden: ",
+  "executes_processes": "ejecutan procesos reales dentro de tu negocio.",
+  "try_demo": "Probar demo",
+  "terms_and_conditions": "Términos y condiciones",
+
+  "whyUnique": "Por qué somos distintos",
+  "easyToUse": "Fácil de usar",
+  "easyToUseDescription": "No necesitás conocimientos técnicos: construí y ajustá tus agentes desde una interfaz <1>100% no-code</1>, pensada para equipos de negocio.",
+  "quickImplementation": "Implementación rápida",
+  "quickImplementationDescription": "Ponemos tu primer agente en producción en días, no en meses, con <1>acompañamiento experto</1> durante todo el proceso.",
+  "totalCustomization": "Personalización total",
+  "totalCustomizationDescription": "Cada agente se adapta a tus procesos, tu tono de marca y tus sistemas, con <1>integraciones a medida</1> para cada área de tu empresa.",
+  "scalability": "Escalabilidad",
+  "scalabilityDescription": "Empezá con un agente y escalá a una red completa de agentes conectados, <1>sin rehacer nada desde cero</1>.",
+  "latamFocus": "Foco en LATAM",
+  "latamFocusDescription": "Diseñado por y para empresas latinoamericanas, con <1>soporte local y en español</1> en cada etapa.",
+
+  "brainwave_services": [
+    "Automatización de atención al cliente 24/7",
+    "Calificación y seguimiento automático de leads",
+    "Integración con tu CRM, ERP y herramientas actuales",
+    "Generación de contenido y respuestas personalizadas",
+    "Reportes y métricas de desempeño en tiempo real"
+  ],
+
+  "firstSection": {
+    "title": "Una IA que entiende tu negocio y actúa en consecuencia",
+    "seeMore": "Ver más"
+  },
+
+  "secondSection": {
+    "title": "Una solución de IA para cada etapa de tu empresa",
+    "smallBusiness": "Pequeñas empresas",
+    "smallBusiness_desc": "Sumá tu primer agente de IA sin fricción. Automatizá <1>un proceso clave</1> —ventas, soporte o agendamiento— y liberá tiempo de tu equipo desde el primer día.",
+    "drive": "Conocé Drive",
+    "mediumBusiness": "Empresas medianas",
+    "mediumBusiness_desc": "Gestioná varios agentes en paralelo desde una plataforma no-code. Conectá <1>tus canales y sistemas</1> para escalar la operación sin sumar headcount.",
+    "foundation": "Conocé Foundation",
+    "enterprise": "Grandes empresas",
+    "enterprise_desc": "Una capa de IA que se integra a tu CRM, ERP, BI y sistemas core, diseñada por Bizit Global para <1>ejecutar procesos de punta a punta</1> con gobernanza y SLA enterprise.",
+    "evolution": "Conocé Evolution"
+  },
+
+  "third_section": {
+    "bizit_points": [
+      "Más de 15 años acompañando la transformación digital de empresas en LATAM",
+      "Equipo multidisciplinario de IA, datos e integraciones",
+      "Implementaciones a medida, desde la estrategia hasta la operación"
+    ],
+    "drive": "DRIVE",
+    "foundation": "FOUNDATION",
+    "evolution": "EVOLUTION",
+    "title": "Un ecosistema de IA para cada nivel de madurez",
+    "description": "Desde tu primer agente hasta una infraestructura de IA que opera en toda tu organización: elegí el nivel que se ajusta a donde estás hoy.",
+    "trust": "Empresas que ya confían en nosotros",
+    "bizit_title": "Bizit Global",
+    "bizit_description": "BGenAI es desarrollado por Bizit Global, partner tecnológico especializado en transformación digital e inteligencia artificial aplicada a procesos de negocio.",
+    "support_title": "Soporte dedicado",
+    "support_description": "Un equipo de especialistas te acompaña en la implementación, el ajuste fino y el soporte continuo de tus agentes de IA.",
+    "support_detail": "Disponible en español, con tiempos de respuesta pensados para tu operación.",
+    "certifications": "Certificaciones",
+    "certifications_description": "Trabajamos con los más altos estándares de calidad y seguridad de la información en cada proyecto.",
+    "trusted_by": "Marcas que confían en BGenAI"
+  },
+
+  "fourth_section": {
+    "title": "Videos tutoriales",
+    "subtitle": "Aprendé a sacarle el máximo provecho a tus agentes de IA",
+    "footer": "© Bizit Global. Todos los derechos reservados."
+  },
+
+  "footer": {
+    "linksTitle": "Enlaces",
+    "home": "Inicio",
+    "about": "Nosotros",
+    "users": "Clientes",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "bizit": "Bizit Global",
+    "terms": "Términos y condiciones",
+    "newsletter": "Suscribite para recibir novedades"
+  },
+
+  "features": {
+    "1": { "title": "Automatización inteligente", "description": "Agentes que ejecutan tareas repetitivas para que tu equipo se enfoque en lo que importa." },
+    "2": { "title": "Atención conversacional 24/7", "description": "Respondé consultas de clientes en cualquier momento, en Web y WhatsApp." },
+    "3": { "title": "Agendamiento automático", "description": "Coordiná reuniones y turnos sin ida y vuelta de mensajes." },
+    "4": { "title": "Gestión de email", "description": "Clasificá, respondé y dale seguimiento a tus correos de forma automática." },
+    "5": { "title": "Integraciones nativas", "description": "Conectá tus agentes con el CRM, ERP y herramientas que ya usás." },
+    "6": { "title": "Ventas asistidas por IA", "description": "Acompañá a tus clientes durante todo el proceso de compra." },
+    "7": { "title": "Seguridad y control de accesos", "description": "Definí permisos y trazabilidad para cada agente y cada proceso." },
+    "8": { "title": "Búsqueda inteligente", "description": "Encontrá información en segundos dentro de tus propios documentos." },
+    "9": { "title": "Métricas en tiempo real", "description": "Medí el impacto de tus agentes con reportes claros y accionables." },
+    "10": { "title": "Identidad de marca consistente", "description": "Tus agentes hablan con el tono y la personalidad de tu marca." }
+  },
+
+  "services": {
+    "drive": {
+      "title": "Drive",
+      "description": "Tu primer agente de IA, listo para operar en semanas.",
+      "features": [
+        { "title": "Incluye", "items": ["1 agente preconfigurado", "Integración Web y WhatsApp", "Soporte de implementación"] }
+      ]
+    },
+    "foundation": {
+      "title": "Foundation",
+      "description": "Una plataforma no-code para gestionar varios agentes a la vez.",
+      "features": [
+        { "title": "Incluye", "items": ["Hasta 3 agentes en paralelo", "Multicanal", "Integración con CRM/ERP"] }
+      ]
+    },
+    "evolution": {
+      "title": "Evolution",
+      "description": "La infraestructura de IA que transforma cada área de tu organización.",
+      "features": [
+        { "title": "Incluye", "items": ["Agentes ilimitados", "Gobernanza y SLA enterprise", "Implementación a medida"] }
+      ]
+    }
+  }
+}
